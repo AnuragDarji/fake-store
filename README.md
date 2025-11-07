@@ -31,5 +31,5 @@ A high-performance React e-commerce application built with modern web technologi
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/AnuragDarji/fake-store.git
 cd fakestore-react
